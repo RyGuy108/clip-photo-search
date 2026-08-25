@@ -1,0 +1,10 @@
+[
+  {
+    "query": "dog on a beach",
+    "relevant": ["vacation/dog-beach.jpg"]
+  },
+  {
+    "query": "restaurant receipt screenshot",
+    "relevant": ["Screenshots/receipt.png"]
+  }
+]

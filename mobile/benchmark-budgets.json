@@ -1,0 +1,13 @@
+{
+  "requirePhysicalDevice": true,
+  "minimumIndexedPhotos": 20,
+  "minimumImageSamples": 3,
+  "maximum": {
+    "modelReadyMs": 10000,
+    "imageEmbeddingMeanMs": 1500,
+    "textEmbeddingMeanMs": 750,
+    "vectorSearchMeanMs": 250,
+    "ocrMeanMs": 2000,
+    "ocrFailureRate": 0.2
+  }
+}

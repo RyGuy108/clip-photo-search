@@ -1,0 +1,20 @@
+node_modules/
+.expo/
+android/
+ios/
+coverage/
+tests/
+docs/
+benchmark-reports/
+*.log
+.env
+.env.*
+
+# Generated locally and intentionally absent from Git, but required in every build archive.
+assets/models/*.onnx
+assets/models/tokenizer.json
+assets/models/manifest.json
+!assets/models/image_encoder.onnx
+!assets/models/text_encoder.onnx
+!assets/models/tokenizer.json
+!assets/models/manifest.json

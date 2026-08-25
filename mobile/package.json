@@ -1,0 +1,45 @@
+{
+  "name": "clip-photo-search-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "onnxruntimeExtensionsEnabled": "true",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "ios": "expo run:ios",
+    "android": "expo run:android",
+    "prebuild": "expo prebuild",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "verify:assets": "node scripts/verify-mobile-assets.mjs",
+    "verify:release": "node scripts/verify-release-readiness.mjs",
+    "verify:publish": "node scripts/verify-release-readiness.mjs --publish",
+    "benchmarks": "node scripts/summarize-benchmarks.mjs",
+    "eas-build-pre-install": "node scripts/verify-mobile-assets.mjs && node scripts/verify-release-readiness.mjs",
+    "check": "tsc --noEmit && vitest run && node scripts/verify-mobile-assets.mjs && node scripts/verify-release-readiness.mjs"
+  },
+  "dependencies": {
+    "expo": "~57.0.0",
+    "expo-asset": "~57.0.0",
+    "expo-background-task": "~57.0.0",
+    "expo-dev-client": "~57.0.14",
+    "expo-device": "~57.0.1",
+    "expo-file-system": "~57.0.0",
+    "expo-image-manipulator": "~57.0.0",
+    "expo-media-library": "~57.0.0",
+    "expo-ocr-kit": "0.1.4",
+    "expo-splash-screen": "~57.0.8",
+    "expo-sqlite": "~57.0.0",
+    "expo-system-ui": "~57.0.2",
+    "expo-task-manager": "~57.0.0",
+    "jpeg-js": "^0.4.4",
+    "onnxruntime-react-native": "^1.23.2",
+    "react": "19.2.3",
+    "react-native": "0.86.2"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.0",
+    "typescript": "~5.9.2",
+    "vitest": "^4.1.0"
+  }
+}
